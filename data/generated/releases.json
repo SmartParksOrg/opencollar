@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T06:46:40+00:00",
+  "generated_at": "2026-11-30T06:43:09+00:00",
   "repositories": {
     "ble-settings-app": {
       "archived": false,
@@ -7,7 +7,7 @@
       "latest_release": null,
       "latest_tag": null,
       "open_issues": 0,
-      "pushed_at": "2026-11-13T09:49:45Z"
+      "pushed_at": "2026-11-27T13:22:50Z"
     },
     "raw_logs_decoder": {
       "archived": false,
@@ -275,50 +275,45 @@
       "latest_release": {
         "assets": [
           {
-            "name": "air-quality-v8.0.3.zip",
-            "size": 52985881,
-            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.3/air-quality-v8.0.3.zip"
+            "name": "open-collar-v8.0.4-debug.zip",
+            "size": 70823217,
+            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.4/open-collar-v8.0.4-debug.zip"
           },
           {
-            "name": "open-collar-v8.0.3-debug.zip",
-            "size": 70814687,
-            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.3/open-collar-v8.0.3-debug.zip"
+            "name": "open-collar-v8.0.4-prov.zip",
+            "size": 63794170,
+            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.4/open-collar-v8.0.4-prov.zip"
           },
           {
-            "name": "open-collar-v8.0.3-prov.zip",
-            "size": 63786436,
-            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.3/open-collar-v8.0.3-prov.zip"
+            "name": "open-collar-v8.0.4.zip",
+            "size": 58668961,
+            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.4/open-collar-v8.0.4.zip"
           },
           {
-            "name": "open-collar-v8.0.3.zip",
-            "size": 58662213,
-            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.3/open-collar-v8.0.3.zip"
-          },
-          {
-            "name": "samples-v8.0.3.zip",
+            "name": "samples-v8.0.4.zip",
             "size": 26823200,
-            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.3/samples-v8.0.3.zip"
+            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.4/samples-v8.0.4.zip"
           },
           {
-            "name": "settings-v8.0.3.json",
+            "name": "settings-v8.0.4.json",
             "size": 34022,
-            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.3/settings-v8.0.3.json"
+            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.4/settings-v8.0.4.json"
           },
           {
-            "name": "ttn_decoder-v8.0.3.js",
+            "name": "ttn_decoder-v8.0.4.js",
             "size": 18064,
-            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.3/ttn_decoder-v8.0.3.js"
+            "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/download/v8.0.4/ttn_decoder-v8.0.4.js"
           }
         ],
-        "name": "v8.0.3",
+        "name": "v8.0.4",
         "prerelease": false,
-        "published_at": "2026-10-07T11:52:59Z",
-        "tag": "v8.0.3",
-        "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/tag/v8.0.3"
+        "published_at": "2026-11-24T12:45:03Z",
+        "tag": "v8.0.4",
+        "url": "https://github.com/SmartParksOrg/smartparks-opencollar-edge-fw-public/releases/tag/v8.0.4"
       },
-      "latest_tag": "v8.0.3",
+      "latest_tag": "v8.0.4",
       "open_issues": 0,
-      "pushed_at": "2026-10-07T11:52:54Z"
+      "pushed_at": "2026-11-24T12:44:57Z"
     },
     "smartparks-rangeredge-hardware": {
       "archived": false,
